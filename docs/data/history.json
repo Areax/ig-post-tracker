@@ -583,8 +583,9 @@
         "status": "ok"
       },
       "itsjisselrivera": {
-        "message": "account is private or has no visible posts",
-        "status": "error"
+        "permalink": "https://www.instagram.com/p/DgQDUijEUEC/",
+        "posted": true,
+        "status": "ok"
       },
       "karthik_g_vijay": {
         "permalink": "https://www.instagram.com/p/DgRS6nqxWC0/",
@@ -632,8 +633,8 @@
         "status": "ok"
       },
       "itsjisselrivera": {
-        "message": "HTTP 404; HTML fallback failed: could not find numeric user id on profile page",
-        "status": "error"
+        "posted": false,
+        "status": "ok"
       },
       "karthik_g_vijay": {
         "permalink": "https://www.instagram.com/p/DgT19rMkYaD/",
@@ -651,7 +652,7 @@
         "status": "ok"
       },
       "somafemme": {
-        "permalink": "https://www.instagram.com/p/DgSpahUsQL_/",
+        "permalink": "https://www.instagram.com/p/DgTtFcCI0mm/",
         "posted": true,
         "status": "ok"
       },
@@ -682,8 +683,9 @@
         "status": "ok"
       },
       "itsjisselrivera": {
-        "message": "account is private or has no visible posts",
-        "status": "error"
+        "permalink": "https://www.instagram.com/p/DgWC3pHxrWY/",
+        "posted": true,
+        "status": "ok"
       },
       "karthik_g_vijay": {
         "permalink": "https://www.instagram.com/p/DgWhj5URt25/",
@@ -711,7 +713,56 @@
         "status": "ok"
       }
     },
-    "2026-11-30": {},
+    "2026-11-30": {
+      "_alexlago_": {
+        "permalink": "https://www.instagram.com/p/DgYtmSsvDy2/",
+        "posted": true,
+        "status": "ok"
+      },
+      "dingdongduong": {
+        "posted": false,
+        "status": "ok"
+      },
+      "efficient_movement": {
+        "permalink": "https://www.instagram.com/p/DgZGaSnHLw7/",
+        "posted": true,
+        "status": "ok"
+      },
+      "getlakhi": {
+        "posted": false,
+        "status": "ok"
+      },
+      "itsjisselrivera": {
+        "permalink": "https://www.instagram.com/p/DgY7qhcxSKO/",
+        "posted": true,
+        "status": "ok"
+      },
+      "karthik_g_vijay": {
+        "permalink": "https://www.instagram.com/p/DgZIC0dkS_0/",
+        "posted": true,
+        "status": "ok"
+      },
+      "meghchasesfreedom": {
+        "permalink": "https://www.tiktok.com/@meghchasesfreedom/video/7714177447750552845",
+        "posted": true,
+        "status": "ok"
+      },
+      "seancacho": {
+        "permalink": "https://www.instagram.com/p/DgZEfncFXyn/",
+        "posted": true,
+        "status": "ok"
+      },
+      "somafemme": {
+        "permalink": "https://www.instagram.com/p/DgXOOQmsYb9/",
+        "posted": true,
+        "status": "ok"
+      },
+      "tippi_madz": {
+        "permalink": "https://www.instagram.com/p/DgZOe2FEW6H/",
+        "posted": true,
+        "status": "ok"
+      }
+    },
     "2026-12-01": {},
     "2026-12-02": {},
     "2026-12-03": {},
@@ -740,5 +791,5 @@
   "platforms": {
     "meghchasesfreedom": "tiktok"
   },
-  "updated_at": "2026-11-30T12:33:03.334118-08:00"
+  "updated_at": "2026-12-01T20:58:02.694880-08:00"
 }
