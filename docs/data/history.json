@@ -652,7 +652,7 @@
         "status": "ok"
       },
       "somafemme": {
-        "permalink": "https://www.instagram.com/p/DgTtFcCI0mm/",
+        "permalink": "https://www.instagram.com/p/DgSpahUsQL_/",
         "posted": true,
         "status": "ok"
       },
@@ -993,7 +993,7 @@
         "status": "ok"
       },
       "somafemme": {
-        "permalink": "https://www.instagram.com/p/DglRzh8OlxH/",
+        "permalink": "https://www.instagram.com/p/Dgk-VxPO9sR/",
         "posted": true,
         "status": "ok"
       },
@@ -1002,7 +1002,51 @@
         "status": "ok"
       }
     },
-    "2026-12-06": {},
+    "2026-12-06": {
+      "_alexlago_": {
+        "permalink": "https://www.instagram.com/p/DgoqBAqP0LA/",
+        "posted": true,
+        "status": "ok"
+      },
+      "dingdongduong": {
+        "posted": false,
+        "status": "ok"
+      },
+      "efficient_movement": {
+        "message": "HTTP 404; HTML fallback failed: could not find numeric user id on profile page",
+        "status": "error"
+      },
+      "getlakhi": {
+        "posted": false,
+        "status": "ok"
+      },
+      "itsjisselrivera": {
+        "permalink": "https://www.instagram.com/p/DgoQvi4uDUf/",
+        "posted": true,
+        "status": "ok"
+      },
+      "karthik_g_vijay": {
+        "posted": false,
+        "status": "ok"
+      },
+      "meghchasesfreedom": {
+        "permalink": "https://www.tiktok.com/@meghchasesfreedom/video/7716284599051078925",
+        "posted": true,
+        "status": "ok"
+      },
+      "seancacho": {
+        "posted": false,
+        "status": "ok"
+      },
+      "somafemme": {
+        "posted": false,
+        "status": "ok"
+      },
+      "tippi_madz": {
+        "posted": false,
+        "status": "ok"
+      }
+    },
     "2026-12-07": {},
     "2026-12-08": {},
     "2026-12-09": {},
@@ -1025,5 +1069,5 @@
   "platforms": {
     "meghchasesfreedom": "tiktok"
   },
-  "updated_at": "2026-12-06T08:40:27.393382-08:00"
+  "updated_at": "2026-12-07T13:05:59.989492-08:00"
 }
