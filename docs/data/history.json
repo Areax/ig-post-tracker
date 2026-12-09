@@ -993,7 +993,7 @@
         "status": "ok"
       },
       "somafemme": {
-        "permalink": "https://www.instagram.com/p/Dgj4BQfOqtB/",
+        "permalink": "https://www.instagram.com/p/Dgk-VxPO9sR/",
         "posted": true,
         "status": "ok"
       },
@@ -1075,15 +1075,17 @@
         "status": "ok"
       },
       "meghchasesfreedom": {
-        "message": "navigation to profile page failed: APIRequestContext.get: Client network socket disconnected before secure TLS connection was established (ECONNRESET)\nCall log:\n  - \u2192 GET https://www.tiktok.com/embed/@meghchasesfreedom\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36\n    - accept: */*\n    - accept-encoding: gzip,deflate,br\n    - cookie: ttwid=1%7CDmUq8Mwnc_hdoQ1BIA52cyVFl_t3xVd9MWBrXM5nigw%7C1796070781%7C4dfcf416bdf5443096903f6681c57f8b588f27cd29c57a453e62a21c61932e4d\n",
-        "status": "error"
+        "permalink": "https://www.tiktok.com/@meghchasesfreedom/video/7716756694532967694",
+        "posted": true,
+        "status": "ok"
       },
       "seancacho": {
         "posted": false,
         "status": "ok"
       },
       "somafemme": {
-        "posted": false,
+        "permalink": "https://www.instagram.com/p/Dgphb6yOn-z/",
+        "posted": true,
         "status": "ok"
       },
       "tippi_madz": {
@@ -1092,7 +1094,53 @@
         "status": "ok"
       }
     },
-    "2026-12-08": {},
+    "2026-12-08": {
+      "_alexlago_": {
+        "posted": false,
+        "status": "ok"
+      },
+      "dingdongduong": {
+        "permalink": "https://www.instagram.com/p/DgtiuKysrhJ/",
+        "posted": true,
+        "status": "ok"
+      },
+      "efficient_movement": {
+        "posted": false,
+        "status": "ok"
+      },
+      "getlakhi": {
+        "posted": false,
+        "status": "ok"
+      },
+      "itsjisselrivera": {
+        "permalink": "https://www.instagram.com/p/DgtUlZRuOj8/",
+        "posted": true,
+        "status": "ok"
+      },
+      "karthik_g_vijay": {
+        "posted": false,
+        "status": "ok"
+      },
+      "meghchasesfreedom": {
+        "permalink": "https://www.tiktok.com/@meghchasesfreedom/video/7717073138550426894",
+        "posted": true,
+        "status": "ok"
+      },
+      "seancacho": {
+        "posted": false,
+        "status": "ok"
+      },
+      "somafemme": {
+        "permalink": "https://www.instagram.com/p/Dgtg2UboEFK/",
+        "posted": true,
+        "status": "ok"
+      },
+      "tippi_madz": {
+        "permalink": "https://www.instagram.com/p/DgtfCB7IUmr/",
+        "posted": true,
+        "status": "ok"
+      }
+    },
     "2026-12-09": {},
     "2026-12-10": {},
     "2026-12-11": {},
@@ -1113,5 +1161,5 @@
   "platforms": {
     "meghchasesfreedom": "tiktok"
   },
-  "updated_at": "2026-12-08T11:46:55.664892-08:00"
+  "updated_at": "2026-12-09T14:47:01.687005-08:00"
 }
