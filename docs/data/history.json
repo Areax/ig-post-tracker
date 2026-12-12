@@ -1177,7 +1177,7 @@
         "status": "ok"
       },
       "somafemme": {
-        "permalink": "https://www.instagram.com/p/Dgua_8COTWZ/",
+        "permalink": "https://www.instagram.com/p/Dguzy6yuMv0/",
         "posted": true,
         "status": "ok"
       },
@@ -1187,7 +1187,52 @@
         "status": "ok"
       }
     },
-    "2026-12-10": {},
+    "2026-12-10": {
+      "_alexlago_": {
+        "posted": false,
+        "status": "ok"
+      },
+      "dingdongduong": {
+        "posted": false,
+        "status": "ok"
+      },
+      "efficient_movement": {
+        "posted": false,
+        "status": "ok"
+      },
+      "getlakhi": {
+        "posted": false,
+        "status": "ok"
+      },
+      "itsjisselrivera": {
+        "permalink": "https://www.instagram.com/p/DgyNCOYyIcU/",
+        "posted": true,
+        "status": "ok"
+      },
+      "karthik_g_vijay": {
+        "posted": false,
+        "status": "ok"
+      },
+      "meghchasesfreedom": {
+        "permalink": "https://www.tiktok.com/@meghchasesfreedom/video/7717837314415758622",
+        "posted": true,
+        "status": "ok"
+      },
+      "seancacho": {
+        "posted": false,
+        "status": "ok"
+      },
+      "somafemme": {
+        "permalink": "https://www.instagram.com/p/DgxNcGOg3we/",
+        "posted": true,
+        "status": "ok"
+      },
+      "tippi_madz": {
+        "permalink": "https://www.instagram.com/p/DgyOdkdod1w/",
+        "posted": true,
+        "status": "ok"
+      }
+    },
     "2026-12-11": {},
     "2026-12-12": {}
   },
@@ -1206,5 +1251,5 @@
   "platforms": {
     "meghchasesfreedom": "tiktok"
   },
-  "updated_at": "2026-12-10T16:37:27.270727-08:00"
+  "updated_at": "2026-12-11T16:49:28.165431-08:00"
 }
