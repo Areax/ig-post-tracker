@@ -788,7 +788,7 @@
         "status": "ok"
       },
       "karthik_g_vijay": {
-        "permalink": "https://www.instagram.com/p/DgcB_UEJ8qI/",
+        "permalink": "https://www.instagram.com/p/DgbHMpkxpHm/",
         "posted": true,
         "status": "ok"
       },
@@ -1235,7 +1235,8 @@
     },
     "2026-12-11": {
       "_alexlago_": {
-        "posted": false,
+        "permalink": "https://www.instagram.com/p/Dg1Uv_PCGeY/",
+        "posted": true,
         "status": "ok"
       },
       "dingdongduong": {
@@ -1269,7 +1270,7 @@
         "status": "ok"
       },
       "somafemme": {
-        "permalink": "https://www.instagram.com/p/Dgz5GD1MIVX/",
+        "permalink": "https://www.instagram.com/p/DgzyETXAk7B/",
         "posted": true,
         "status": "ok"
       },
@@ -1279,7 +1280,52 @@
         "status": "ok"
       }
     },
-    "2026-12-12": {}
+    "2026-12-12": {
+      "_alexlago_": {
+        "permalink": "https://www.instagram.com/p/Dg3qvA5im_t/",
+        "posted": true,
+        "status": "ok"
+      },
+      "dingdongduong": {
+        "posted": false,
+        "status": "ok"
+      },
+      "efficient_movement": {
+        "permalink": "https://www.instagram.com/p/Dg3B7rCvO-Q/",
+        "posted": true,
+        "status": "ok"
+      },
+      "getlakhi": {
+        "posted": false,
+        "status": "ok"
+      },
+      "itsjisselrivera": {
+        "permalink": "https://www.instagram.com/p/Dg3yB1KRoAc/",
+        "posted": true,
+        "status": "ok"
+      },
+      "karthik_g_vijay": {
+        "posted": false,
+        "status": "ok"
+      },
+      "meghchasesfreedom": {
+        "permalink": "https://www.tiktok.com/@meghchasesfreedom/video/7718450774187068686",
+        "posted": true,
+        "status": "ok"
+      },
+      "seancacho": {
+        "posted": false,
+        "status": "ok"
+      },
+      "somafemme": {
+        "posted": false,
+        "status": "ok"
+      },
+      "tippi_madz": {
+        "posted": false,
+        "status": "ok"
+      }
+    }
   },
   "handles": [
     "tippi_madz",
@@ -1296,5 +1342,5 @@
   "platforms": {
     "meghchasesfreedom": "tiktok"
   },
-  "updated_at": "2026-12-12T15:22:25.853499-08:00"
+  "updated_at": "2026-12-13T15:06:46.418728-08:00"
 }
