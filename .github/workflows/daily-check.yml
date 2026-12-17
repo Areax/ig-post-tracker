@@ -1,28 +1,16 @@
 name: Daily Instagram post check
 
-# GitHub Actions cron is UTC-only and does not shift for daylight saving,
-# so we fire twice a day (covering both PST and PDT) targeting roughly
-# 00:30 America/Los_Angeles:
-#   00:30 PST (UTC-8, ~Nov-Mar) = 08:30 UTC
-#   00:30 PDT (UTC-7, ~Mar-Nov) = 07:30 UTC
+# No schedule trigger. This used to run twice a day on cron (07:30 and
+# 08:30 UTC, covering ~00:30 America/Los_Angeles in both PST and PDT).
+# That schedule was removed so GitHub no longer starts this workflow on
+# its own. workflow_dispatch (manual runs from the Actions tab) is
+# unchanged and always runs, regardless of the guard below - a human
+# explicitly asking for a run should never get silently skipped.
 #
-# GitHub's own scheduler is best-effort and can run cron jobs late -
-# minutes to hours late is normal, and both firings landed 30-95 minutes
-# late the first two times this actually ran (see git history for the
-# guard rewrite this replaced, which used a tight time-of-day tolerance
-# window and as a result never once let a run through). The guard below
-# no longer cares what time it is - it only checks whether today's local
-# date already has a successful run (via docs/data/history.json's
-# updated_at), so a late firing still runs, and the second of the two
-# daily cron firings harmlessly no-ops once the first one succeeds.
-#
-# workflow_dispatch (manual runs from the Actions tab) always runs,
-# regardless of the guard - a human explicitly asking for a run should
-# never get silently skipped.
+# The guard only matters for any non-manual event: it checks whether
+# today's local date already has a successful run (via
+# docs/data/history.json's updated_at).
 on:
-  schedule:
-    - cron: "30 8 * * *"
-    - cron: "30 7 * * *"
   workflow_dispatch:
     inputs:
       handles:
